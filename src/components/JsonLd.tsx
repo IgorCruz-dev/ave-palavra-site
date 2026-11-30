@@ -7,6 +7,7 @@ import { CONTEUDO, ESCOLA, SEO } from '@/content/site';
 export function JsonLd({ baseUrl }: { baseUrl: string }) {
   const footer = CONTEUDO.footer;
   const enroll = CONTEUDO.enroll;
+  const sameAs = (footer?.socials ?? []).map((s) => s.url).filter((u) => /^https?:\/\//.test(u));
 
   // "R. Torquato Caleiro, 725" + "Vila Nicácio · Franca/SP" → rua, cidade e UF.
   const linhas = footer?.address_lines ?? [];
@@ -23,7 +24,8 @@ export function JsonLd({ baseUrl }: { baseUrl: string }) {
     ...(footer?.email ? { email: footer.email } : {}),
     ...(footer?.phones?.length ? { telephone: footer.phones[0] } : {}),
     ...(CONTEUDO.hero?.founded_year ? { foundingDate: String(CONTEUDO.hero.founded_year) } : {}),
-    ...(footer?.socials?.length ? { sameAs: footer.socials.map((s) => s.url) } : {}),
+    // Só perfis externos: âncoras internas do rodapé (ex.: "#servicos") não são redes sociais.
+    ...(sameAs.length ? { sameAs } : {}),
     ...(footer?.hours ? { openingHours: footer.hours } : {}),
   };
 
