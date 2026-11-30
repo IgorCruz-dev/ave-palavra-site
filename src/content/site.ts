@@ -53,7 +53,7 @@ export const CONTEUDO: SiteContent = {
       logo_dark_url: '/img/logo-navy.webp',
       show_whatsapp: true,
       logo_light_url: '/img/logo-white.webp',
-      whatsapp_number: '5516999866530',
+      whatsapp_number: '5516981813535',
     },
     hero: {
       proof: [
@@ -248,7 +248,7 @@ export const CONTEUDO: SiteContent = {
       primary_cta: {
         type: 'whatsapp',
         label: 'Quero conhecer o curso',
-        value: '5516999866530',
+        value: '5516981813535',
         message: 'Olá! Gostaria de saber mais sobre o curso de Redação e Humanidades da Ave, Palavra!',
       },
     },
@@ -312,7 +312,7 @@ export const CONTEUDO: SiteContent = {
       primary_cta: {
         type: 'whatsapp',
         label: 'Quero conhecer o Miguilim',
-        value: '5516999866530',
+        value: '5516981813535',
         message: 'Olá! Gostaria de saber mais sobre o Curso Miguilim da Ave, Palavra!',
       },
     },
@@ -383,7 +383,7 @@ export const CONTEUDO: SiteContent = {
       primary_cta: {
         type: 'whatsapp',
         label: 'Falar sobre treinamentos',
-        value: '5516999866530',
+        value: '5516981813535',
         message: 'Olá! Gostaria de saber mais sobre os treinamentos e o português empresarial da Ave, Palavra!',
       },
     },
@@ -397,8 +397,8 @@ export const CONTEUDO: SiteContent = {
       contact: {
         hours: 'Seg. a sex. · 9h às 18h',
         address: 'R. Torquato Caleiro, 725 · Franca/SP',
-        phone_number: '5516999866530',
-        phone_display: '(16) 99986-6530',
+        phone_number: '5516981813535',
+        phone_display: '(16) 98181-3535',
       },
       eyebrow: 'Matrículas abertas',
       visible: true,
@@ -410,7 +410,7 @@ export const CONTEUDO: SiteContent = {
       primary_cta: {
         type: 'whatsapp',
         label: 'Quero garantir minha vaga',
-        value: '5516999866530',
+        value: '5516981813535',
         message: 'Olá! Gostaria de saber mais sobre as aulas de redação da Ave, Palavra!',
       },
       title_lines: [
@@ -436,9 +436,7 @@ export const CONTEUDO: SiteContent = {
       email: 'atendimento@avepalavraecia.com.br',
       hours: 'Seg. a sex. · 9h às 18h',
       phones: [
-        '(16) 99986-6530',
         '(16) 98181-3535',
-        '(16) 3025-6530',
       ],
       socials: [
         {
