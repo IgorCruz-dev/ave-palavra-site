@@ -55,18 +55,28 @@ export function ResultsSection({
         </header>
 
         {(showEssay || showEvolution || showApprovals || showRealStat) && (
-          <div className="results__grid">
+          <div className={`results__grid${!showEssay ? ' results__grid--single' : ''}`}>
             {showEssay && essay && <EssaySheet3D essay={essay} symbolUrl={symbolUrl} />}
 
             {(showEvolution || showApprovals || showRealStat) && (
               <div className="results__side">
                 {showRealStat && realStat && <RealStatCard stat={realStat} />}
+                {showEssay && essay?.author && <p className="results__author">Redação de {essay.author}</p>}
                 {showEvolution && evolution && <EvolutionCard evolution={evolution} />}
                 {showApprovals && approvals && <ApprovalsCard approvals={approvals} preview={preview} />}
               </div>
             )}
           </div>
         )}
+
+        {showEssay && essay?.paragraphs?.length ? (
+          <details className="results__essay-full">
+            <summary>Ler a redação completa</summary>
+            <p><strong>Tema:</strong> {essay.theme}</p>
+            {essay.author && <p><strong>Autoria:</strong> {essay.author}</p>}
+            {essay.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+          </details>
+        ) : null}
 
         {results.facts.length > 0 && (
           <Reveal as="ul" className="facts">

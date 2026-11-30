@@ -251,6 +251,11 @@ html:has([data-org-site]) {
   .demo-tag--inline{margin-top:14px}
   .demo-tag--light{color:#ffe98a;background:rgba(246,212,74,.08);border-color:rgba(246,212,74,.45)}
 
+  .results__author{font-weight:700;color:var(--navy)}
+  .results__essay-full{margin-top:24px;padding:24px;background:#fff;border-radius:var(--r);line-height:1.7;color:var(--text)}
+  .results__essay-full summary{cursor:pointer;font-weight:700;color:var(--navy)}
+  .results__essay-full p{margin-top:16px}
+  .results__grid--single{grid-template-columns:minmax(0,1fr)}
   .results__side{display:flex;flex-direction:column;gap:24px}
   .card{background:#fff;border-radius:var(--r);padding:28px 30px;box-shadow:0 1px 0 rgba(255,255,255,.8) inset,0 30px 60px -30px rgba(13,26,74,.3),0 0 0 1px var(--line);transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
   .card:hover{box-shadow:0 1px 0 #fff inset,0 40px 70px -28px rgba(13,26,74,.38),0 0 0 1px rgba(43,196,216,.35)}
@@ -471,7 +476,7 @@ html:has([data-org-site]) {
     .name-card b{font-size:13px}.name-card span{font-size:11px}
     .pen{width:150px;right:-6px;left:auto;bottom:auto;top:28px}
 
-    .hero__copy{padding:0 20px 56px;margin-top:-34px}
+    .hero__copy{width:100%;min-width:0;padding:0 20px 56px;margin-top:-34px}
     .hero__copy .eyebrow{font-size:11px;letter-spacing:.16em}
     .hero__title{font-size:44px;line-height:1.02;margin:14px 0 18px}
     .hero__lead{font-size:16.5px}
@@ -699,7 +704,7 @@ html:has([data-org-site]) {
   .tl__seg--intervalo{background:repeating-linear-gradient(135deg,var(--mist) 0 5px,#e2e9f4 5px 10px)}
   .tl__seg b{font-family:var(--serif);font-size:19px;font-weight:600;color:#fff;letter-spacing:-.01em;white-space:nowrap}
   .tl__seg--intervalo b{color:var(--muted);font-size:14px}
-  .tl__legend{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;border-top:1px solid var(--line);padding-top:18px}
+  .tl__legend{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;border-top:1px solid var(--line);padding-top:18px}
   .tl__legend li{display:flex;flex-direction:column;gap:3px}
   .tl__legend i{width:26px;height:4px;border-radius:3px;background:var(--navy);margin-bottom:5px}
   .tl__legend li.is-break i{background:#d6deec}
@@ -728,7 +733,7 @@ html:has([data-org-site]) {
   .classes li{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:13px 0;border-top:1px solid var(--line)}
   .classes li:first-child{border-top:0;padding-top:0}
   .classes b{font-family:var(--serif);font-size:19px;font-weight:600;color:var(--ink)}
-  .classes span{font-size:14.5px;color:var(--muted);font-weight:600;white-space:nowrap}
+  .classes span{font-size:14.5px;color:var(--muted);font-weight:600;text-align:right}
   .ticks{display:grid;gap:11px}
   .ticks li{display:flex;align-items:flex-start;gap:11px;font-size:15px;font-weight:600;color:var(--text)}
   .ticks .tick{flex:none;width:19px;height:19px;margin-top:1px}
@@ -802,7 +807,7 @@ html:has([data-org-site]) {
   .lens__bridge{position:absolute;top:50%;right:100%;width:34px;height:2.5px;margin-top:-1px;background:var(--ink);border-radius:2px}
 
   /* turmas Alfa e Beta */
-  .mig__groups{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:76px}
+  .mig__groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:76px}
   .mgroup{background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.9);border-radius:var(--r);padding:32px 32px 30px;box-shadow:0 26px 54px -34px rgba(90,60,80,.45);transition:transform .5s var(--ease)}
   .mgroup:hover{transform:translateY(-4px)}
   .mgroup__top{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:baseline;padding-bottom:16px;border-bottom:1px solid rgba(28,48,110,.1);margin-bottom:20px}
@@ -839,10 +844,9 @@ html:has([data-org-site]) {
   .svc-card__blocks p{font-size:14.5px;line-height:1.55;color:rgba(232,240,255,.72)}
   .svc__others{margin-top:34px;padding-top:28px;border-top:1px solid rgba(255,255,255,.12)}
   .svc__others .panel__kicker{color:var(--sky)}
-  .svc__list{display:grid;grid-template-columns:repeat(4,1fr);column-gap:28px;margin-top:16px}
+  .svc__list{display:grid;grid-template-columns:1fr;column-gap:28px;margin-top:16px}
   .svc__list li{position:relative;padding:12px 0 12px 20px;border-bottom:1px solid rgba(255,255,255,.08);font-size:15px;font-weight:600;color:rgba(232,240,255,.88);line-height:1.35}
   .svc__list li::before{content:"";position:absolute;left:0;top:19px;width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 3px rgba(43,196,216,.18)}
-  @media (max-width:1100px){ .svc__list{grid-template-columns:repeat(2,1fr)} }
   @media (max-width:600px){
     .svc__list{column-gap:16px}
     .svc__list li{font-size:14px;padding:10px 0 10px 16px}
@@ -1052,8 +1056,9 @@ html:has([data-org-site]) { scroll-behavior: auto; }
     .team__grid .tmember{flex-basis:calc((100% - 28px) / 3)}
 
     /* Rodapé em duas colunas, com a marca ocupando a linha toda. */
-    .foot__grid{grid-template-columns:1fr 1fr;gap:28px 20px}
+    .foot__grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}
     .foot__grid > :first-child{grid-column:1 / -1}
+    .foot__col{min-width:0;overflow-wrap:anywhere}
 
     /* A fachada é horizontal: o cartão de contato só encosta na base dela. */
     .contact-card{margin-top:-28px}
@@ -1061,7 +1066,6 @@ html:has([data-org-site]) { scroll-behavior: auto; }
     /* Linha do tempo da aula: a barra sem os números não dizia nada e a
        legenda em duas colunas se espalhava. Vira uma lista, um tempo por
        linha com os minutos à direita, e a barra fica fina, só proporção. */
-    .tl__total{display:none}
     .tl__top{margin-bottom:14px}
     .tl__bar{height:10px;gap:3px;margin-bottom:6px}
     .tl__seg{min-width:8px;border-radius:5px;padding:0;box-shadow:none}

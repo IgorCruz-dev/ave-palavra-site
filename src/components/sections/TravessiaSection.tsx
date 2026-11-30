@@ -98,6 +98,16 @@ export function TravessiaSection({
               </Reveal>
             )}
 
+            {travessia.investment && (
+              <Reveal className="panel" index={2}>
+                <h3 className="panel__title">{travessia.investment.title}</h3>
+                <ul className="classes">
+                  <li><b>Parcelado</b><span>{travessia.investment.installments}</span></li>
+                  <li><b>À vista</b><span>{travessia.investment.upfront}</span></li>
+                </ul>
+              </Reveal>
+            )}
+
             {travessia.primary_cta && (
               <Reveal className="trav__cta" index={2}>
                 <CtaButton
@@ -213,11 +223,6 @@ function ClassTimeline({
 }: {
   timeline: NonNullable<TravessiaData['timeline']>;
 }) {
-  const total = timeline.blocks.reduce((sum, b) => sum + b.minutes, 0);
-  const hours = Math.floor(total / 60);
-  const minutes = total % 60;
-  const totalLabel = minutes ? `${hours}h${String(minutes).padStart(2, '0')}` : `${hours} horas`;
-
   return (
     <Reveal className="tl">
       <div className="tl__top">
@@ -227,19 +232,7 @@ function ClassTimeline({
             {timeline.title}
           </h3>
         </div>
-        <p className="tl__total">{totalLabel} de permanência</p>
-      </div>
-
-      <div className="tl__bar" aria-hidden="true">
-        {timeline.blocks.map((block, i) => (
-          <div
-            key={block.label + i}
-            className={`tl__seg tl__seg--${block.kind}`}
-            style={{ '--min': block.minutes } as React.CSSProperties}
-          >
-            <b>{block.minutes} min</b>
-          </div>
-        ))}
+        <p className="tl__total">{timeline.total_label}</p>
       </div>
 
       <ul className="tl__legend">
@@ -247,7 +240,7 @@ function ClassTimeline({
           <li key={block.label + i} className={block.kind === 'intervalo' ? 'is-break' : undefined}>
             <i aria-hidden="true" />
             <b>{block.label}</b>
-            <span>{block.minutes} minutos</span>
+            {block.minutes != null && <span>{block.minutes} minutos</span>}
           </li>
         ))}
       </ul>

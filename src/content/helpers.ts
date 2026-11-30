@@ -96,5 +96,6 @@ export function interpolateYearsDeep<T>(node: T, foundedYear?: number | null, no
 export function whatsappUrl(raw: string | null | undefined, message?: string): string | null {
   const digits = (raw ?? '').replace(/\D/g, '');
   if (digits.length < 10) return null;
-  return `https://wa.me/${digits}${message ? `?text=${encodeURIComponent(message)}` : ''}`;
+  const international = digits.length === 10 || digits.length === 11 ? `55${digits}` : digits;
+  return `https://wa.me/${international}${message ? `?text=${encodeURIComponent(message)}` : ''}`;
 }

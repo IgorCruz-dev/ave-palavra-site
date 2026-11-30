@@ -38,7 +38,7 @@ export const CONTEUDO: SiteContent = {
           anchor: 'redacao',
           children: [
             { label: 'Redação', anchor: 'redacao', hint: 'Redação e Humanidades · vestibular', tone: 'teal' },
-            { label: 'Miguilim', anchor: 'miguilim', hint: 'Português e cultura · 7º e 8º ano', tone: 'warm' },
+            { label: 'Miguilim', anchor: 'miguilim', hint: 'Português e cultura · 7º ao 9º ano', tone: 'warm' },
             { label: 'Empresarial', anchor: 'servicos', hint: 'Português empresarial e SIPAT\u2019s', tone: 'navy' },
           ],
         },
@@ -151,15 +151,15 @@ export const CONTEUDO: SiteContent = {
       },
       timeline: {
         kicker: 'Dinâmica da aula',
-        title: 'Três horas, três tempos',
+        title: 'Uma tarde de aprendizado',
+        total_label: '3h15 de permanência presencial',
         blocks: [
-          { minutes: 55, label: 'Humanidades', kind: 'aula' },
-          { minutes: 5, label: 'Intervalo', kind: 'intervalo' },
-          { minutes: 45, label: 'Escrita em aula', kind: 'aula' },
+          { minutes: 60, label: 'Humanidades', kind: 'aula' },
+          { minutes: 65, label: 'Escrita obrigatória em aula', kind: 'aula' },
           { minutes: 15, label: 'Intervalo', kind: 'intervalo' },
           { minutes: 60, label: 'Técnica de redação', kind: 'aula' },
         ],
-        note: 'Uma vez por semana, com intervalos planejados para o descanso.',
+        note: 'Uma vez por semana, mais 1 hora semanal de Gramática Aplicada on-line.',
       },
       pillars: [
         {
@@ -224,23 +224,28 @@ export const CONTEUDO: SiteContent = {
       },
       classes: {
         kicker: 'Turmas',
-        title: 'Horários de 2026',
+        title: 'Horários de 2027',
         items: [
-          { day: 'Quartas-feiras', time: 'das 14h às 17h' },
-          { day: 'Quintas-feiras', time: 'das 15h às 18h' },
+          { day: 'Terças-feiras', time: 'das 14h às 17h15' },
+          { day: 'Quartas-feiras', time: 'das 14h30 às 17h45' },
+          { day: 'Quintas-feiras', time: 'das 15h às 18h15' },
         ],
         // MANUTENÇÃO ANUAL: turmas e horários mudam a cada ano letivo.
-        note: 'Turmas do ano letivo de 2026. Os horários são revistos a cada ano.',
+        note: 'Turmas do ano letivo de 2027. Escolha seu turno.',
       },
+      investment: { title: 'Investimento 2027', installments: '11 parcelas de R$ 630,00 (total de R$ 6.930,00)', upfront: 'R$ 6.300,00 à vista no Pix' },
       general: {
         kicker: 'Aspecto geral',
         items: [
-          'Uma vez por semana',
-          'Três horas de permanência',
-          'Turmas reduzidas',
+          'Uma vez por semana, com 3h15 presenciais',
+          '1 hora semanal de Gramática Aplicada on-line',
+          'Turmas de até 20 alunos',
+          'Até 50 correções no ano',
           'Correções semanais',
           'Simulados quinzenais',
-          'Intervalos planejados para o descanso',
+          'Tutorias individuais personalizadas',
+          'Material autoral e Guia Cultural',
+          'Plataforma digital',
           'Aulas verticais',
           'Foco no eixo temático da semana',
         ],
@@ -258,17 +263,15 @@ export const CONTEUDO: SiteContent = {
       title: 'O mundo não mudou.\nMudou o',
       title_highlight: 'jeito de olhar.',
       title_highlight_inline: false,
-      // DIVERGÊNCIA A CONFIRMAR: o PDF institucional diz 7º e 8º ano; o áudio
-      // do founder diz "sexto, sétimo, oitavo". Vale o PDF até confirmarem.
-      audience: '7º e 8º ano',
+      audience: '7º ao 9º ano',
       story_html: 'Você conhece a história do Miguilim? Ele é um personagem de um conto de Guimarães Rosa. Era um menino do sertão que via o mundo meio embaçado e confuso. Até o dia em que colocou óculos pela primeira vez e descobriu que as árvores, os pássaros e as pessoas tinham <strong>contornos definidos, cores vivas e detalhes incríveis</strong>.',
       pull_quote: 'O Curso Miguilim é exatamente esse par de óculos.',
       lens_phrase: 'contornos definidos, cores vivas e detalhes incríveis',
       groups: [
         {
           name: 'Turma Alfa',
-          subtitle: 'Cultura e Classes Gramaticais',
-          schedule: 'Segundas-feiras, das 14h às 15h30',
+          subtitle: '7º ano · Cultura e Morfologia',
+          schedule: 'Sextas-feiras, das 15h30 às 17h',
           items: [
             {
               title: 'Bússola',
@@ -282,23 +285,33 @@ export const CONTEUDO: SiteContent = {
         },
         {
           name: 'Turma Beta',
-          subtitle: 'Compreensão, Interpretação e Redação',
-          schedule: 'Quartas-feiras, das 15h30 às 17h',
+          subtitle: '7º e 8º ano · Interpretação e produção de texto',
+          schedule: 'Segundas-feiras, das 15h30 às 17h',
           items: [
             {
-              title: 'Desmontar para entender',
+              title: 'Engenharia de Bordo',
               text: 'Frases, músicas e textos desmontados como peças de Lego, para compreender como cada parte se encaixa.',
             },
             {
               title: 'O Laboratório da Língua',
-              text: 'Momentos quinzenais de estruturação e planejamento de textos.',
+              text: 'Oficinas quinzenais de planejamento, estruturação e escrita de diferentes gêneros textuais.',
             },
+          ],
+        },
+        {
+          name: 'Turma Delta · Nova',
+          subtitle: '8º e 9º ano · Sintaxe e leitura crítica',
+          schedule: 'Quartas-feiras, das 15h30 às 17h',
+          items: [
+            { title: 'Cartografia da Frase', text: 'Revisão das classes de palavras aplicada à sintaxe, às funções e às relações que dão sentido e clareza ao período.' },
+            { title: 'Horizontes de Leitura', text: 'Leitura aprofundada, interpretação crítica e ampliação de repertório cultural.' },
           ],
         },
       ],
       general: {
         kicker: 'Aspecto geral',
         items: [
+          'Travessia de 8 meses',
           'Uma vez por semana',
           'Uma hora e meia de aula',
           'Material autoral',
@@ -371,7 +384,6 @@ export const CONTEUDO: SiteContent = {
         kicker: 'Também oferecemos',
         items: [
           'Acompanhamento escolar',
-          'Acompanhamento profissional',
           'Aula particular',
           'Contação de histórias',
           'Eventos culturais',
@@ -395,7 +407,7 @@ export const CONTEUDO: SiteContent = {
         '{years} anos de história em Franca',
       ],
       contact: {
-        hours: 'Seg. a sex. · 9h às 18h',
+        hours: '',
         address: 'R. Torquato Caleiro, 725 · Franca/SP',
         phone_number: '5516999866530',
         phone_display: '(16) 99986-6530',
@@ -420,7 +432,7 @@ export const CONTEUDO: SiteContent = {
       ],
       secondary_cta: {
         type: 'whatsapp',
-        label: 'Conversar com a equipe',
+        label: 'Falar com Filipe',
         value: '5516981813535',
         message: null,
       },
@@ -434,16 +446,19 @@ export const CONTEUDO: SiteContent = {
     footer: {
       about: 'Redação, português e humanidades para quem está atravessando o vestibular, e formação para empresas. Desde julho de 2010, em Franca.',
       email: 'atendimento@avepalavraecia.com.br',
-      hours: 'Seg. a sex. · 9h às 18h',
+      hours: '',
       phones: [
         '(16) 99986-6530',
-        '(16) 98181-3535',
-        '(16) 3025-6530',
+        'Filipe · (16) 98181-3535',
       ],
       socials: [
         {
           url: 'https://www.instagram.com/ave_palavra/',
           label: 'Instagram · @ave_palavra',
+        },
+        {
+          url: 'https://www.tiktok.com/@ave_palavra',
+          label: 'TikTok · @ave_palavra',
         },
         {
           url: 'https://www.facebook.com/AvePalavraFranca/',
@@ -599,7 +614,7 @@ export const CONTEUDO: SiteContent = {
           },
         ],
         circled: 'tem',
-        visible: true,
+        visible: false,
         total_max: 1000,
         highlights: [
           {
@@ -651,7 +666,7 @@ export const CONTEUDO: SiteContent = {
       title_highlight_inline: true,
     },
     results: {
-      lead: 'O que é resultado real vem com a fonte declarada. O que é demonstração do método vem marcado como exemplo ilustrativo.',
+      lead: 'O aprendizado se constrói com escrita autoral, acompanhamento e dedicação ao longo da travessia.',
       // A faixa de fatos (2010 · 2 formatos · Ativa · Português e Cia) saiu:
       // repetia os números do herói, e o pedido foi uma página mais curta.
       facts: [],
@@ -691,21 +706,25 @@ export const CONTEUDO: SiteContent = {
       real_stat: {
         visible: true,
         kicker: 'Resultado do curso',
-        value: '87%',
-        label: 'dos alunos com nota maior que 800',
-        source: 'Dado divulgado pela escola no material institucional do curso de Redação e Humanidades de 2026.',
+        value: '88%',
+        label: 'dos alunos com nota maior que 800 no ENEM',
+        source: 'Dado divulgado pela escola no material de matrículas de 2027 para o curso de Redação e Humanidades.',
       },
       featured_essay: {
-        score: 960,
-        theme: 'Modelo ENEM · 30 linhas',
-        excerpt: 'A democratização do acesso à leitura no Brasil esbarra em um paradoxo: nunca se produziu tanto texto, e nunca foi tão difícil sustentar a atenção sobre um único livro...',
-        visible: true,
-        comments: [
-          'Excelente repertório!',
-          'Ótima articulação ✓',
-        ],
+        score: 880,
         max_score: 1000,
-        is_example: true,
+        author: 'Marcos Vilares Velloni Filho',
+        theme: 'Desafios para a garantia de uma formação educacional inclusiva para pessoas com transtorno do espectro autista no Brasil',
+        excerpt: 'A Constituição Federal de 1988 estabelece a educação como um direito de todos, garantindo o acesso e a permanência dos cidadãos no ambiente escolar.',
+        paragraphs: [
+          'A Constituição Federal de 1988 estabelece a educação como um direito de todos, garantindo o acesso e a permanência dos cidadãos no ambiente escolar. Entretanto, no Brasil, pessoas com Transtorno do Espectro Autista (TEA) ainda enfrentam dificuldades para ter uma formação verdadeiramente inclusiva. Nesse sentido, a falta de preparo das instituições de ensino e a insuficiência de profissionais especializados configuram-se como grandes obstáculos para a efetivação desse direito.',
+          'Primeiramente, destaca-se a falta de capacitação dos profissionais da educação como um dos principais desafios. Embora existam leis que assegurem a inclusão de pessoas com deficiência nas escolas, muitos professores não possuem formação adequada para lidar com as diferentes necessidades dos estudantes autistas. Como consequência, esses alunos podem não receber o acompanhamento necessário para desenvolver suas habilidades, o que prejudica tanto seu aprendizado quanto sua integração social.',
+          'Além disso, a estrutura de muitas instituições de ensino ainda é insuficiente para garantir uma inclusão efetiva. A ausência de salas de apoio, recursos pedagógicos adaptados e profissionais como psicopedagogos e acompanhantes especializados dificulta a participação dos estudantes com TEA nas atividades escolares. Dessa forma, percebe-se que apenas garantir a matrícula desses indivíduos não é suficiente, sendo necessário oferecer condições para que eles permaneçam e aprendam de maneira adequada.',
+          'Portanto, é fundamental que o Ministério da Educação, em parceria com as secretarias estaduais e municipais, amplie programas de capacitação para professores e demais funcionários das escolas, por meio de cursos sobre o TEA e estratégias de ensino inclusivas. Ademais, o Poder Público deve aumentar os investimentos destinados à contratação de profissionais especializados e à adaptação da estrutura escolar. Assim, será possível transformar a inclusão prevista nas leis em uma realidade concreta, garantindo às pessoas com autismo uma formação educacional digna, igualitária e de qualidade.',
+        ],
+        visible: true,
+        comments: [],
+        is_example: false,
       },
       title_highlight: 'evolução.',
       title_highlight_inline: true,

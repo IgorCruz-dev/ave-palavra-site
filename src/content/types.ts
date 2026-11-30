@@ -100,7 +100,9 @@ export interface FeaturedEssay {
   score: number | null;
   max_score: number;
   theme: string;
+  author?: string;
   excerpt: string;
+  paragraphs?: string[];
   comments: string[];
   is_example: boolean;
 }
@@ -321,7 +323,7 @@ export type SiteTheme = Record<string, string>;
 /** Um bloco da aula na linha do tempo das 3h de permanência. */
 export interface ClassBlock {
   /** Duração em minutos — define a largura do bloco na barra. */
-  minutes: number;
+  minutes: number | null;
   label: string;
   /** Intervalos são pintados em cinza e não recebem rótulo longo. */
   kind: 'aula' | 'intervalo';
@@ -353,7 +355,7 @@ export interface TravessiaSection {
   /** Foto de uma aula real, logo abaixo da linha do tempo. Reusa `.place`. */
   photo: PlaceBand | null;
   /** Linha do tempo das 3h: 55' humanidades, 45' escrita, 60' técnica. */
-  timeline: { kicker: string; title: string; blocks: ClassBlock[]; note: string } | null;
+  timeline: { kicker: string; title: string; total_label: string; blocks: ClassBlock[]; note: string } | null;
   /** O que cada parte do curso é, em detalhe. */
   pillars: { title: string; text: string }[];
   /**
@@ -364,6 +366,7 @@ export interface TravessiaSection {
   boards: { kicker: string; title: string; items: string[]; note: string } | null;
   /** Turmas e horários. Reais, mas mudam todo ano — exigem manutenção anual. */
   classes: { kicker: string; title: string; items: CourseSchedule[]; note: string } | null;
+  investment: { title: string; installments: string; upfront: string } | null;
   /** Características gerais (1x/semana, turmas reduzidas, simulados…). */
   general: { kicker: string; items: string[] } | null;
   primary_cta: Cta | null;

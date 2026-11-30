@@ -1,0 +1,8 @@
+*.pdf
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.env*
+.git/
+materials/
