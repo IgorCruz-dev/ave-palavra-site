@@ -53,7 +53,7 @@ export const CONTEUDO: SiteContent = {
       logo_dark_url: '/img/logo-navy.webp',
       show_whatsapp: true,
       logo_light_url: '/img/logo-white.webp',
-      whatsapp_number: '5516999866530',
+      whatsapp_number: '5516981813535',
     },
     hero: {
       proof: [
@@ -226,14 +226,13 @@ export const CONTEUDO: SiteContent = {
         kicker: 'Turmas',
         title: 'Horários de 2027',
         items: [
-          { day: 'Terças-feiras', time: 'das 14h às 17h15' },
           { day: 'Quartas-feiras', time: 'das 14h30 às 17h45' },
           { day: 'Quintas-feiras', time: 'das 15h às 18h15' },
         ],
         // MANUTENÇÃO ANUAL: turmas e horários mudam a cada ano letivo.
         note: 'Turmas do ano letivo de 2027. Escolha seu turno.',
       },
-      investment: { title: 'Investimento 2027', installments: '11 parcelas de R$ 630,00 (total de R$ 6.930,00)', upfront: 'R$ 6.300,00 à vista no Pix' },
+      investment: null,
       general: {
         kicker: 'Aspecto geral',
         items: [
@@ -253,7 +252,7 @@ export const CONTEUDO: SiteContent = {
       primary_cta: {
         type: 'whatsapp',
         label: 'Quero conhecer o curso',
-        value: '5516999866530',
+        value: '5516981813535',
         message: 'Olá! Gostaria de saber mais sobre o curso de Redação e Humanidades da Ave, Palavra!',
       },
     },
@@ -325,7 +324,7 @@ export const CONTEUDO: SiteContent = {
       primary_cta: {
         type: 'whatsapp',
         label: 'Quero conhecer o Miguilim',
-        value: '5516999866530',
+        value: '5516981813535',
         message: 'Olá! Gostaria de saber mais sobre o Curso Miguilim da Ave, Palavra!',
       },
     },
@@ -395,7 +394,7 @@ export const CONTEUDO: SiteContent = {
       primary_cta: {
         type: 'whatsapp',
         label: 'Falar sobre treinamentos',
-        value: '5516999866530',
+        value: '5516981813535',
         message: 'Olá! Gostaria de saber mais sobre os treinamentos e o português empresarial da Ave, Palavra!',
       },
     },
@@ -409,8 +408,8 @@ export const CONTEUDO: SiteContent = {
       contact: {
         hours: '',
         address: 'R. Torquato Caleiro, 725 · Franca/SP',
-        phone_number: '5516999866530',
-        phone_display: '(16) 99986-6530',
+        phone_number: '5516981813535',
+        phone_display: '(16) 98181-3535',
       },
       eyebrow: 'Matrículas abertas',
       visible: true,
@@ -422,7 +421,7 @@ export const CONTEUDO: SiteContent = {
       primary_cta: {
         type: 'whatsapp',
         label: 'Quero garantir minha vaga',
-        value: '5516999866530',
+        value: '5516981813535',
         message: 'Olá! Gostaria de saber mais sobre as aulas de redação da Ave, Palavra!',
       },
       title_lines: [
@@ -430,12 +429,7 @@ export const CONTEUDO: SiteContent = {
         'de aprovação pode',
         'ser',
       ],
-      secondary_cta: {
-        type: 'whatsapp',
-        label: 'Falar com Filipe',
-        value: '5516981813535',
-        message: null,
-      },
+      secondary_cta: null,
       contact_kicker: 'Fale com a gente',
       // Única foto do lugar físico que temos, recortada de dentro do post de
       // Instagram (a arte não entra; a foto, sim).
@@ -448,17 +442,12 @@ export const CONTEUDO: SiteContent = {
       email: 'atendimento@avepalavraecia.com.br',
       hours: '',
       phones: [
-        '(16) 99986-6530',
-        'Filipe · (16) 98181-3535',
+        '(16) 98181-3535',
       ],
       socials: [
         {
           url: 'https://www.instagram.com/ave_palavra/',
           label: 'Instagram · @ave_palavra',
-        },
-        {
-          url: 'https://www.tiktok.com/@ave_palavra',
-          label: 'TikTok · @ave_palavra',
         },
         {
           url: 'https://www.facebook.com/AvePalavraFranca/',
