@@ -5,7 +5,7 @@
   "description": "Site institucional da Ave, Palavra! — Português e Cia (Franca/SP)",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build --webpack",
     "start": "npx serve out",
     "lint": "eslint",
     "typecheck": "tsc --noEmit"
